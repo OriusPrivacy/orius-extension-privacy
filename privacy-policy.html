@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Orius Web Extension</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .last-updated {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .contact {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        
+        .contact h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for Orius Web Extension</h1>
+        <p class="last-updated">Last Updated: <span id="date"></span></p>
+        
+        <h2>1. Introduction</h2>
+        <p>
+            This Privacy Policy describes how the Orius Web Extension ("we", "our", or "the extension") handles information. 
+            The Orius Web Extension is a browser extension that provides access to the Orius decentralized compute platform.
+        </p>
+        
+        <h2>2. Data Collection</h2>
+        <p>
+            <strong>The Orius Web Extension does not collect, store, or transmit any personal data or user information.</strong>
+        </p>
+        <p>
+            The extension functions as a simple interface that embeds the Orius web application (extension.orius.io) 
+            in an iframe. The extension itself does not:
+        </p>
+        <ul>
+            <li>Collect any personal information</li>
+            <li>Store any data on your device</li>
+            <li>Transmit any data to third parties</li>
+            <li>Track your browsing activity</li>
+            <li>Access your browsing history</li>
+            <li>Monitor your keystrokes or mouse movements</li>
+        </ul>
+        
+        <h2>3. Third-Party Services</h2>
+        <p>
+            The extension displays content from <strong>https://extension.orius.io</strong> within an iframe. 
+            This remote content is loaded securely via HTTPS and is sandboxed within the iframe.
+        </p>
+        <p>
+            Any data collection, processing, or storage that may occur is handled by the Orius platform 
+            (extension.orius.io) and is subject to their own privacy policy and terms of service. 
+            We recommend reviewing the privacy policy of extension.orius.io for information about their data handling practices.
+        </p>
+        
+        <h2>4. Permissions</h2>
+        <p>
+            The extension requires access to <strong>https://extension.orius.io/*</strong> to display the Orius 
+            platform interface. This permission is necessary to load and display the web application content 
+            within the extension popup. No other permissions are requested.
+        </p>
+        
+        <h2>5. Data Security</h2>
+        <p>
+            Since the extension does not collect or store any data, there is no user data at risk. 
+            The extension only displays remote content in a secure, sandboxed iframe environment.
+        </p>
+        
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>
+            We may update this Privacy Policy from time to time. Any changes will be posted on this page 
+            with an updated "Last Updated" date. We encourage you to review this Privacy Policy periodically.
+        </p>
+        
+        <h2>7. Compliance</h2>
+        <p>
+            This extension complies with Chrome Web Store Developer Program Policies. We do not:
+        </p>
+        <ul>
+            <li>Sell or transfer user data to third parties</li>
+            <li>Use or transfer user data for purposes unrelated to the extension's single purpose</li>
+            <li>Use or transfer user data to determine creditworthiness or for lending purposes</li>
+        </ul>
+        
+        <div class="contact">
+            <h3>Contact Information</h3>
+            <p>
+                If you have any questions about this Privacy Policy, please contact us through the 
+                Orius platform at <a href="https://extension.orius.io">extension.orius.io</a>.
+            </p>
+        </div>
+    </div>
+    
+    <script>
+        // Set current date
+        document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+    </script>
+</body>
+</html>
+
